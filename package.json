@@ -3,13 +3,14 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "server": "node server.js",
-    "client": "cd client && npm start",
-    "dev": "concurrently \"node server.js\" \"cd client && npm start\"",
-    "start": "concurrently \"node server.js\" \"cd client && npm start\""
-  },
+"scripts": {
+  "test": "echo \"Error: no test specified\" && exit 1",
+  "server": "node server.js",
+  "client": "cd client && npm start",
+  "dev": "concurrently \"node server.js\" \"cd client && npm start\"",
+  "start": "node server.js",
+  "build": "cd client && npm install && npm run build"
+},
   "keywords": [],
   "author": "",
   "license": "ISC",
